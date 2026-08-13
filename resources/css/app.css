@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap');
+@import 'tailwindcss';
+
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+    --font-serif: 'Playfair Display', Georgia, Cambria, "Times New Roman", Times, serif;
+
+    --color-brand-maroon: #5B1E31;
+    --color-brand-maroon-light: #7A2E44;
+    --color-brand-maroon-dark: #3F1220;
+    --color-brand-gold: #C5A880; /* Elegant soft gold */
+    --color-brand-gold-dark: #A6875B;
+    --color-brand-gold-light: #DFCDA8;
+    --color-brand-cream: #FAF5EF;
+    --color-brand-cream-dark: #F3EBE0;
+    --color-brand-blush: #FBF7F5;
+    --color-brand-charcoal: #2C2C2C;
+}
+
